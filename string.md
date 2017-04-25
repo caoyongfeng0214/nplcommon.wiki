@@ -1,5 +1,3 @@
-# string
-
 一些常见的字符串处理函数，是对 [NPL](https://github.com/LiXizhi/NPLRuntime) 原生 `string` 的扩展。
 
 *****
