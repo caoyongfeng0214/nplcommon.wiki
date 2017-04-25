@@ -12,6 +12,10 @@
 
 **obj** : _table_ 。可选。若有参数需要传递给要执行的方法，可通过此参数传递。
 
+返回值：
+
+一个 timer 对象。
+
 示例一：
 
     setTimeout(function()
