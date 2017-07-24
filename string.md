@@ -2,14 +2,6 @@
 
 *****
 
-> ## 使用方法
-
-在你自己的项目的启动文件中引入该模块即可：
-
-    NPL.load('string');
-
-*****
-
 > ## 文档
 
 > ### replace(oldValue, newValue)
